@@ -66,7 +66,7 @@
 
 Honor Education provides custom learning solutions for organizations, combining expert faculty instruction with AI-driven technology to cultivate organizational judgment. Their services include curriculum design, AI‑supported practice, and integration with LTI‑compliant LMSs, aiming to improve corporate learning, culture, and decision‑making.
 
-**Areas:** Learning · Curriculum Design · Organizational Judgment · Compliance
+**Areas:** Learning · Curriculum Design · Organizational Judgment · Compliance · AI Coaching
 
 ## Honor Education on APIs.io
 
@@ -93,12 +93,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://www.honor.education/)
 - [Support](https://support.honor.education/hc/en-us)
 - [Blog](https://www.honor.education/blog)
-- [Terms of service](https://www.honor.education/terms-of-use)
+- [Terms of service](https://www.honor.educationterms-of-use)
 - [Privacy policy](https://www.honor.education/privacy-policy)
 
 ## API Evangelist rating
 
-**Kin Score 11.3** — emerging · rubric 0.27.0 · scored 2026-12-04
+**Kin Score 9.6** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
@@ -107,16 +107,16 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 7.1 |
-| Access clarity | 21.1 |
+| Access clarity | 17.0 |
 
-**Agent readiness 9.6** — agent-aware
+**Agent readiness 16.6** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | — |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
@@ -128,15 +128,19 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
-| Delegated Identity | — |
+| Delegated Identity | served (partial credit) |
 | Protected Resource Metadata | — |
-| Dynamic Client Registration | — |
+| Dynamic Client Registration | yes |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | served (partial credit) |
 
-**Regulatory alignment 19.6** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 13.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/honor-education/](https://apis.io/providers/honor-education/).
 
